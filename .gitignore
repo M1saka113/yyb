@@ -1,0 +1,25 @@
+# Ren'Py 编译缓存
+*.rpyc
+*.rpyb
+game/cache/
+
+# 玩家存档与本地进度（含隐私，不该上传）
+game/saves/
+
+# 签名密钥（绝不能上传，泄露后别人可冒充你签名应用）
+*.keystore
+*.pem
+android.keystore
+bundle.keystore
+
+# 打包产物与日志
+*.apk
+*.exe
+*.log
+log.txt
+traceback.txt
+
+# 系统/编辑器杂项
+.DS_Store
+Thumbs.db
+__pycache__/

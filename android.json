@@ -1,0 +1,23 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": null,
+    "icon_name": "\u8d77\u98ce\u65f6\u4e0e\u4f60\u5e76\u80a9",
+    "include_pil": false,
+    "include_sqlite": false,
+    "layout": null,
+    "name": "\u8d77\u98ce\u65f6\uff0c\u4e0e\u4f60\u5e76\u80a9",
+    "numeric_version": 1,
+    "orientation": "sensorLandscape",
+    "package": "com.workbuddy.windandyou",
+    "permissions": [
+        "VIBRATE"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": true,
+    "version": "1.0"
+}
